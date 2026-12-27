@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "iroha — 学習習慣カレンダー",
+  "short_name": "iroha",
+  "description": "毎日の学習とメモを色で振り返る、自分だけのカレンダー。",
+  "lang": "ja",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#f5f7fb",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "/icon-maskable.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
